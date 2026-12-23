@@ -1,0 +1,13 @@
+UNIT - 4
+Development of lateral surface of solids
+Types of developments :
+1. Parallel line development - 
+2. Radial line development - pyramids, cone
+
+1Q: draw the development of lateral surface of the hexagonal prism of base side 30mm 65mm long axis 
+
+2Q: draw the development of cylinder of base circle 50mm diameter and 70mm long axis w
+
+3Q: draw the development of pentagonal pyramid base side 30mm and axis 65mm long
+
+4Q: draw the development of cone of base diameter 50mm and 70mm axis
